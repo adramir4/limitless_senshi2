@@ -11,7 +11,7 @@ Personal App
 - `icons/` — Vector SVG + iOS/PWA PNG icons (`180x180`, `192x192`, `512x512`)
 - `backend/Code.gs` — Google Apps Script Web App (`/exec`) managing all 7 Google Sheets tabs with full CRUD and JSON/CSV export
 
-## Deploy Frontend ($0 Hosting)
+## Deploy Frontend
 
 No build step required—deploy this folder directly to:
 - **GitHub Pages** (push to a repo → Settings → Pages → Deploy from branch)
@@ -20,7 +20,7 @@ No build step required—deploy this folder directly to:
 
 On **iPhone Safari**: open the deployed URL → tap **Share** → **Add to Home Screen** for full standalone mode.
 
-## Connect Google Sheets Backend (Optional Cloud Sync)
+## Connect Google Sheets Backend
 
 The app works 100% offline out of the box via `localStorage`. To enable automatic cloud sync:
 
