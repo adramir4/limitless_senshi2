@@ -1,6 +1,5 @@
 # Limitless Senshi
-
-Personal anime-themed (*Jujutsu Kaisen* × *Sailor Moon*) mobile-first Fitness & Nutrition PWA hosted at **$0 cost** as a static frontend backed by **Google Sheets + Google Apps Script**.
+Personal App
 
 ## Folder Structure
 
